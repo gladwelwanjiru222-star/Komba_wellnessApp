@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Komba_wellnessApp</string>
+    <string name="fruit_salad">
+        Healthy recipes
+        a Mix of fresh fruits like bananas,apples and oranges \n
+    Fruit Salad\nA mix of fresh fruits like bananas, apples, and oranges.\n\n2.
+    Grilled Chicken\nLow-fat grilled chicken served with vegetables.\n\n3.
+    Vegetable Stir Fry\nCarrots, broccoli, and peppers cooked lightly.\n\n4.
+    Oatmeal Breakfast\nOats with milk and fruits.\n\n5.
+    Avocado Toast\nWhole grain bread topped with avocado.\n\n6.
+    Boiled Eggs\nRich in protein and easy to prepare.\n\n7.
+    Smoothie Bowl\nBlended fruits with yogurt and nuts.\n\n8.
+    Brown Rice and Beans\nHealthy and full of fiber.\n\n9.
+    Baked Fish\nFish baked with lemon and spices.\n\n10.
+    Greek Yogurt with Honey\nGood for digestion and very nutritious.
+    </string>
+    <string name="healty_recipies">Healty Recipies</string>
+    <string name="feeding_advice">
+        feeding advice
+        Prioritize Whole Foods: Focus on nutrient-dense foods like fruits, vegetables, legumes, nuts \n
+    Adequate Protein: Include lean meats, poultry, fish, eggs, beans, and lentils for muscle health.\n
+    Healthy Fats: Choose unsaturated fats found in olive oil, avocados, and nuts rather than saturated fats. \n
+    Limit Processed Foods: Reduce intake of foods high in sugar, sodium, and saturated fats.\n
+    Stay Hydrated: Drink plenty of water throughout the day to support bodily functions.
+    </string>
+</resources>
